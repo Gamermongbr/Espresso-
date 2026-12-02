@@ -1,0 +1,6 @@
+{
+  "name": "Espresso",
+  "description": "Modern music and music video streaming listener with Dark and Pitch Black OLED modes, background playback, Spotify playlist bridge, and 320 kbps MP3 downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
